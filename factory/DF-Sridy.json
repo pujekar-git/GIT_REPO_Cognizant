@@ -1,0 +1,16 @@
+{
+	"name": "DF-Sridy",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "313ae2eb-dce2-4b46-ae08-59e2351ef596",
+		"tenantId": "b5938f1e-889b-498e-ab88-c573c36b8a81"
+	}
+}
